@@ -14,4 +14,15 @@
 ## Create HTML,CSS and Javascript files
 
 ![](https://github.com/mahi6312/Web-and-Mobile/blob/main/ICP1/Documentation/Screenshot%20(3).png)
+## P
 
+Make your changes in a changes branch and save them. It pushes a pull request. Then create a pull request and describe the reason for request
+
+![](https://github.com/mahi6312/Web-and-Mobile/blob/main/ICP1/Documentation/4.png)
+
+## Creating Pull request and merging
+
+![](https://github.com/mahi6312/Web-and-Mobile/blob/main/ICP1/Documentation/5.png)
+
+
+![](https://github.com/mahi6312/Web-and-Mobile/blob/main/ICP1/Documentation/6.png)
